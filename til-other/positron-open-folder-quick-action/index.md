@@ -2,6 +2,7 @@
 title: "How to add an 'Open in Positron' Quick Action for folders on macOS"
 date: '2026-12-08'
 category: Other
+image: thumbnail.jpg
 output: html_document
 ---
 
