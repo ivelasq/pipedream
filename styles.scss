@@ -1,11 +1,9 @@
 /*-- scss:defaults --*/
 
 // Fonts
-@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inconsolata:wght@200..900&display=swap');
-
-$font-family-sans-serif:  "Crimson Text" !default;
-$font-family-serif:       "Crimson Text" !default;
-$font-family-monospace:   "Inconsolata" !default;
+$font-family-serif:       "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, "Times New Roman", serif !default;
+$font-family-sans-serif:  $font-family-serif !default;
+$font-family-monospace:   ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace !default;
 $font-size-base:          1.1rem !default;
 
 // Nav bar
@@ -21,12 +19,12 @@ $font-size-base:          1.1rem !default;
 // Typography
 
 h1.title {
-  font-family: "Crimson Text";
+  font-family: $font-family-serif;
   font-size: 30px;
 }
 
 h1.title.display-7 {
-  font-family: "Crimson Text";
+  font-family: $font-family-serif;
 }
 
 p.subtitle.lead {
@@ -66,7 +64,7 @@ code {
 
 .navbar-title {
   color: #FFFFFF;
-  font-family: "Crimson Text";
+  font-family: $font-family-serif;
 }
 
 a.sidebar-item-text.sidebar-link {
@@ -78,11 +76,11 @@ a.sidebar-item-text.sidebar-link {
 }
 
 .quarto-listing-category {
-    font-family: "Crimson Text";
+    font-family: $font-family-serif;
 }
 
 .quarto-listing-category-title {
-    font-family: "Crimson Text";
+    font-family: $font-family-serif;
 }
 
 code span.sc,
